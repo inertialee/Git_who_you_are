@@ -2,3 +2,4 @@
 # hello world first project
 # git config --global user.name "Kshitij Govil"
 # git config --global user.email "Kshitij.Govil@gmail.com"
+# git init
